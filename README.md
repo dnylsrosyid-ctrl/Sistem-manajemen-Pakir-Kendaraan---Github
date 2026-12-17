@@ -19,10 +19,8 @@ Sistem ini dirancang untuk menggantikan pencatatan parkir manual dengan basis da
 
 | No | Nama Lengkap | NIM | Peran & Kontribusi |
 | :--- | :--- | :--- | :--- |
-| 1 | Rafli Aurelio | 2025071027 | Perancangan skema 6 tabel (3NF), DDL/DML, PL/SQL Trigger & Prosedur, pengujian |
-| 2 | `[Nama Anggota 2]` | `[NIM]` | `[Kontribusi]` |
-| 3 | `[Nama Anggota 3]` | `[NIM]` | `[Kontribusi]` |
-
+| 1 | Daniyal Suharya Rosyid | 2025071026 | Perancangan skema 6 tabel (3NF), DDL/DML, PL/SQL Trigger & Prosedur, pengujian |
+| 2 | Muhammad Irza Maulana | 2023071074 | Laporan Dan Dokumen |
 ---
 
 ## 3. Struktur Direktori Paket Akhir (D12)
